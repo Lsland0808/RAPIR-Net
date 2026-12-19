@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 454 86" width="454" height="86" role="img" aria-label="RAPIR-Net">
+  <style>
+    .ink{fill:#14344a}
+    .accent{fill:#09837c}
+  </style>
+  <g class="ink">
+    <path d="M2 43Q24 11 54 11H61L55 21Q31 20 14 43Q22 54 34 60L29 69Q13 60 2 43Z"/>
+    <path d="M34 43A19 19 0 0 1 57 24L39 56Q34 51 34 43Z"/>
+  </g>
+  <g class="accent">
+    <path d="M104 43Q82 75 52 75H45L51 65Q75 66 92 43Q84 32 72 26L77 17Q93 26 104 43Z"/>
+    <path d="M72 43A19 19 0 0 1 49 62L67 30Q72 35 72 43Z"/>
+  </g>
+  <path fill="#e59d43" d="M70 4H77L36 82H29Z"/>
+  <text x="120" y="66" font-family="Arial,Helvetica,sans-serif" font-size="65" font-weight="700" letter-spacing="-2" class="ink">RAPIR<tspan class="accent">-Net</tspan></text>
+</svg>
